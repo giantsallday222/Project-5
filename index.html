@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <h1>Map Quiz. Please double click on the map the location of:</h1>
+
+            <div id="quiz-log"></div>
+
+            <div id="final-score"></div>
+
+            <div class="timer-area">
+                <div>Time: <span id="timer">00:00</span></div>
+                <div>Best Time: <span id="best-time">--:--</span></div>
+            </div>
+
+            <button id="restart-button" style="display: none;">Play Again</button>
+        </div>
+
+        <div id="map"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- google maps api -->
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBfifOcz0lggKQo19pW4AcJEhfZHQNEpdE&callback=initMap">
+    </script>
+
+</body>
+</html>

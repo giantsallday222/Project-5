@@ -1,0 +1,85 @@
+/* basic styles for the page */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d6c89a;
+    font-family: Georgia, serif;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+/* left side with the questions */
+.sidebar {
+    width: 350px;
+    margin-right: 20px;
+}
+
+.sidebar h1 {
+    font-size: 1.4em;
+    margin: 0;
+}
+
+#quiz-log {
+    margin-top: 10px;
+}
+
+/* the blue bar for each question */
+.question-line {
+    background-color: #3b87b8;
+    color: white;
+    padding: 5px 10px;
+    text-align: center;
+    margin-top: 2px;
+    font-weight: bold;
+}
+
+/* green text for correct answers */
+.correct-line {
+    color: green;
+    text-align: center;
+    padding: 3px 10px;
+    font-weight: bold;
+    background-color: #b8d8e8;
+}
+
+/* red text for wrong answers */
+.wrong-line {
+    color: red;
+    text-align: center;
+    padding: 3px 10px;
+    font-weight: bold;
+    background-color: #b8d8e8;
+}
+
+#final-score {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.timer-area {
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#restart-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    background-color: #3b87b8;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* the actual google map */
+#map {
+    width: 700px;
+    height: 700px;
+    border: 1px solid #999;
+}
